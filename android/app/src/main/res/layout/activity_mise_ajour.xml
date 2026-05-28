@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".controleur.MiseAJour">
+
+    <TextView
+        android:id="@+id/textViewIntro"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/msg"
+        android:textSize="18sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5" />
+
+    <TextView
+        android:id="@+id/textViewNom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/nom"
+        app:layout_constraintTop_toBottomOf="@id/textViewIntro"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp" />
+
+    <EditText
+        android:id="@+id/editTextNom"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/nomV"
+        app:layout_constraintTop_toBottomOf="@id/textViewIntro"
+        app:layout_constraintStart_toEndOf="@id/textViewNom"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/textViewPrenom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/prenom"
+        app:layout_constraintTop_toBottomOf="@id/textViewNom"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/prenomV"
+        android:inputType="number"
+        app:layout_constraintTop_toBottomOf="@+id/textViewNom"
+        app:layout_constraintStart_toEndOf="@+id/textViewPrenom"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/textViewAdresse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/adresse"
+        app:layout_constraintTop_toBottomOf="@id/textViewPrenom"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp" />
+
+    <EditText
+        android:id="@+id/editTextAdresse"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/adresseV"
+        android:inputType="number"
+        app:layout_constraintTop_toBottomOf="@+id/textViewPrenom"
+        app:layout_constraintStart_toEndOf="@+id/textViewAdresse"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/textViewCodePostal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/codePostal"
+        app:layout_constraintTop_toBottomOf="@id/textViewAdresse"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp" />
+
+    <EditText
+        android:id="@+id/editTextCodePostal"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/codePostalV"
+        android:inputType="number"
+        app:layout_constraintTop_toBottomOf="@+id/textViewAdresse"
+        app:layout_constraintStart_toEndOf="@+id/textViewCodePostal"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/textViewVille"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ville"
+        app:layout_constraintTop_toBottomOf="@id/textViewCodePostal"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp" />
+
+    <EditText
+        android:id="@+id/editTextVille"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/villeV"
+        android:inputType="number"
+        app:layout_constraintTop_toBottomOf="@+id/textViewCodePostal"
+        app:layout_constraintStart_toEndOf="@+id/textViewVille"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp" />
+
+    <Button
+        android:id="@+id/btnEnregistrer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/valider"
+        app:layout_constraintTop_toBottomOf="@id/editTextVille"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

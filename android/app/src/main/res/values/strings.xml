@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Application_AP_GSB</string>
+    <string name="Bienvenue">Application d informations pour les visiteurs</string>
+    <string name="bouton1">Consultation en mode connecté via le service Web</string>
+    <string name="bouton2">Importation des données dans la base de données locale</string>
+    <string name="Consultation_button">Consultation en mode déconnecté via la base de données locale</string>
+    <string name="bouton4">Mise à jour de visiteurs dans la base de données locale</string>
+
+    <string name="msg">Voir les messages en console LogCat</string>
+
+    <string name="lejure">Numéro du jure :</string>
+    <string name="numjure">0</string>
+    <string name="prenom">Prenom :</string>
+    <string name="leviticulteur">Viticulteur :</string>
+    <string name="note">50</string>
+    <string name="lanote">Note (0 à 100) :</string>
+    <string name="concours">Concours</string>
+    <string name="zonenote">Note :</string>
+    <string name="valider">Enregistrer</string>
+    <string name="nom">Nom :</string>
+    <string name="numV" />
+    <string name="nomV" />
+    <string name="prenomV" />
+    <string name="adresse">Adresse</string>
+    <string name="adresseV" />
+    <string name="msgSelection_praticien">Choisissez un praticien</string>
+    <string name="ville">Ville :</string>
+    <string name="villeV" />
+    <string name="codePostalV" />
+    <string name="codePostal">Code Postal :</string>
+</resources>

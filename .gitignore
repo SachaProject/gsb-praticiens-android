@@ -1,0 +1,15 @@
+# Backend sensible
+/api-php/fonctions.php
+
+# Android build / IDE
+**/build/
+**/.gradle/
+**/.idea/
+**/.cxx/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
